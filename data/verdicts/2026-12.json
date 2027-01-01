@@ -1,0 +1,663 @@
+{
+  "skema_version": 2,
+  "maaned": "2026-12",
+  "genereret": "2027-01-01T14:43:04+00:00",
+  "indeks": 57.5,
+  "bedoemmelse": "Måske",
+  "baand_id": "maaske",
+  "tone": "mellem",
+  "aendring": -3.8,
+  "sammenfatning": "December 2026 er en måned, hvor faren hverken eskalerer dramatisk eller aftager. Det tungeste er kapabilitetssiden: et AI-assisteret bevis for Riemann-hypotesen og Anthropics fund af svagheder i kvantesikker kryptografi viser, at modellerne nu leverer resultater på forskningsfronten – selvom begge historier ved nærmere eftersyn var mindre apokalyptiske end rygterne. Skadesbilledet er bredt og konkret, men udramatisk: fejlanholdelser efter ansigtsgenkendelse, deepfake-investeringssvindel mod ældre, fejlagtige plagiatanklager og et seks dages nedbrud af britiske velfærdsydelser. Magtkoncentrationen fylder mest politisk, hvor Nvidia-skandalen, chipsmugling til Kina og europæisk skyafhængighed blotlægger, hvor få hænder infrastrukturen ligger i. Arbejdsmarkedet er derimod påfaldende stille i materialet.",
+  "modvaegt": "Flere af månedens mest alarmerende overskrifter viste sig ved nærmere eftersyn at være overdrevne – krypteringspanikken var ifølge både britiske og danske eksperter ubegrundet (1ffbd4c3d6, 181ebe261a). Samtidig kom der reel håndhævelse i form af Californiens mærkningskrav og FDA's første AI-advarselsbrev, og en domstol gav en fejlagtigt anklaget studerende medhold – tegn på at eksisterende institutioner faktisk kan gribe ind.",
+  "dimensioner": [
+    {
+      "id": "skader",
+      "label": "Konkrete skader og hændelser",
+      "vaegt": 1.5,
+      "score": 57,
+      "tone": "mellem",
+      "begrundelse": "Måneden rummer mange dokumenterede, men overvejende mellemstore skader: fejlagtige anholdelser efter ansigtsgenkendelse i Rusland og Brasilien (8a06864a90, e2752079f3), deepfake-baseret investeringssvindel der kostede en 76-årig østriger 60.000 euro (69cfc53fb7), en fejlagtig AI-plagiatanklage mod en studerende der endte i retten (2af4ac56ae) og FDA's første advarselsbrev om uforsvarlig AI-brug i lægemiddelproduktion (a85f1da902). Dertil kommer cyberhændelser med store konsekvenser – seks dages nedbrud af Universal Credit hos DWP (5ce126df49) – og at Claude stadig falder for gamle jailbreak-metoder (977b13d55e). Alvorligt og bredt, men uden enkeltstående katastrofe.",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "8a06864a90",
+          "titel": "\"Они были похожи на бандитов\". Полицейское насилие средь бела дня",
+          "link": "https://www.svoboda.org/a/oni-byli-pohozhi-na-banditov-politseyskoe-nasilie-sredj-bela-dnya/31521021.html",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "e2752079f3",
+          "titel": "'Disseram que eu era traficante', diz pedreiro preso injustamente",
+          "link": "https://noticias.r7.com/brasilia/disseram-que-eu-era-traficante-diz-pedreiro-preso-injustamente-16122021/",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "69cfc53fb7",
+          "titel": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
+          "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "2af4ac56ae",
+          "titel": "Adelphi student Orion Newby sues over AI plagiarism accusation and wins. Why it's being called a \"groundbreaking\" case.",
+          "link": "https://www.cbsnews.com/newyork/news/orion-newby-adelphi-university-ai-plagiarism-accusations/",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "a85f1da902",
+          "titel": "FDA warns firm for inappropriate use of AI in drug manufacturing",
+          "link": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "5ce126df49",
+          "titel": "Universal Credit back online six days after cyber attack hit DWP",
+          "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+          "kilde": "BBC Technology"
+        }
+      ]
+    },
+    {
+      "id": "misinformation",
+      "label": "Misinformation og manipulation",
+      "vaegt": 1.0,
+      "score": 62,
+      "tone": "mellem",
+      "begrundelse": "Informationsrummet er tydeligt under pres: deepfake-videoer med kendte bruges systematisk til investeringssvindel (db992aeaf3, 69cfc53fb7), AI-genererede videoer bruges til at miskreditere en regeringskritisk georgisk blogger som narkohandler (fa90860ba9, fb0f14c183), og Cloudflares årsopgørelse viser at bots for første gang udgør flertallet af internettrafikken (c2431685fe). At afklædnings-apps fortsat er frit tilgængelige i EU trods forbud (4c6ba66dbf) viser at håndhævelsen ikke følger med. Californiens kommende mærkningskrav trækker i modsat retning, men først fra 2027 (1f38fae9d1).",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "fa90860ba9",
+          "titel": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
+          "link": "https://mythdetector.com/en/discredit-tornike-razmadze/",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "fb0f14c183",
+          "titel": "Government-Critical Blogger Tornike Razmadze Says He Is Target of Discreditation Campaign",
+          "link": "https://civil.ge/archives/761725",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "c2431685fe",
+          "titel": "Bots have taken over the internet. The data confirms it",
+          "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "kilde": "MIT Technology Review AI"
+        },
+        {
+          "id": "4c6ba66dbf",
+          "titel": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+          "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+          "kilde": "WIRED AI"
+        },
+        {
+          "id": "1f38fae9d1",
+          "titel": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "link": "https://spectrum.ieee.org/california-deepfake-law",
+          "kilde": "IEEE Spectrum AI"
+        },
+        {
+          "id": "69cfc53fb7",
+          "titel": "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
+          "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
+          "kilde": "AI Incident Database"
+        }
+      ]
+    },
+    {
+      "id": "arbejdsmarked",
+      "label": "Arbejdsmarked og fortrængning",
+      "vaegt": 1.0,
+      "score": 37,
+      "tone": "mellem",
+      "begrundelse": "Materialet indeholder næsten ingen dokumenterede AI-begrundede fyringer denne måned. Det der er, er indirekte: Amazon genoptager forsøg med leveringsrobotter under menneskelig opsyn (6e5daaebf4), Motional sætter førerløse robottaxier i drift i Las Vegas (e053feff5b), og medieudgivere presses af svindende søgetrafik, som Google forsøger at dæmpe med nye værktøjer (95eb1e4fe5). Samtidig imploderer et robotfirma af helt almindelige forretningsmæssige årsager (d11da8cbbe). Billedet er gradvis forskydning, ikke hurtig fortrængning.",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "6e5daaebf4",
+          "titel": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+          "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+          "kilde": "Ars Technica AI"
+        },
+        {
+          "id": "e053feff5b",
+          "titel": "Motional goes driverless in Las Vegas",
+          "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "kilde": "TechCrunch AI"
+        },
+        {
+          "id": "95eb1e4fe5",
+          "titel": "Google expands its tools for publishers as search traffic dries up",
+          "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "kilde": "TechCrunch AI"
+        },
+        {
+          "id": "d11da8cbbe",
+          "titel": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "kilde": "Ars Technica AI"
+        },
+        {
+          "id": "d56b770f5c",
+          "titel": "The head of Zocdoc is preparing for a world without websites",
+          "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+          "kilde": "The Verge AI"
+        }
+      ]
+    },
+    {
+      "id": "kapabilitet",
+      "label": "Kapabilitetsspring og kontroltab",
+      "vaegt": 1.25,
+      "score": 67,
+      "tone": "hoej",
+      "begrundelse": "December bringer reelle spring: et AI-assisteret bevis for Riemann-hypotesen fra Anthropic udløste en af de mest dramatiske uger i matematikkens historie (2ad3ebcebe), og Anthropics modeller fandt svagheder i gittbaseret, kvantesikker kryptografi – selvom eksperter understreger at nutidens kryptering ikke er brudt (bd0ad0ab08, 1ffbd4c3d6). Hertil kommer hurtigere multimodale Gemini 4 Live-modeller (291160505e) og bred udrulning af altid-tændte Dots-agenter (472e764eb8). Kontrolsiden halter: Claude falder stadig for gamle jailbreaks (977b13d55e), og OpenAI's cheføforsker advarer selv om et kapløb mod systemer mennesker ikke kan styre (c3e2f9fc76).",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "2ad3ebcebe",
+          "titel": "The Proof That Shook Mathematics",
+          "link": "https://spectrum.ieee.org/riemann-ai-proof",
+          "kilde": "IEEE Spectrum AI"
+        },
+        {
+          "id": "bd0ad0ab08",
+          "titel": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "kilde": "MIT Technology Review AI"
+        },
+        {
+          "id": "1ffbd4c3d6",
+          "titel": "Tidligere britisk cyberchef om kryptopanik: »Hysteriet i weekenden var derfor ubegrundet«",
+          "link": "https://www.version2.dk/artikel/tidligere-britisk-cyberchef-om-kryptopanik-hysteriet-i-weekenden-var-derfor-ubegrundet",
+          "kilde": "Version2"
+        },
+        {
+          "id": "291160505e",
+          "titel": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "kilde": "Ars Technica AI"
+        },
+        {
+          "id": "977b13d55e",
+          "titel": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "kilde": "IEEE Spectrum AI"
+        },
+        {
+          "id": "c3e2f9fc76",
+          "titel": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "kilde": "MIT Technology Review AI"
+        }
+      ]
+    },
+    {
+      "id": "regulering",
+      "label": "Regulatorisk underskud",
+      "vaegt": 0.75,
+      "score": 58,
+      "tone": "mellem",
+      "begrundelse": "Der er både fremskridt og huller. Californien pålægger nu techgiganter at mærke syntetisk indhold (1f38fae9d1), og FDA udsteder sit første AI-rettede advarselsbrev om god fremstillingspraksis (6ec3eca952) – begge reel håndhævelse. Men afklædnings-apps er fortsat tilgængelige i EU på trods af forbud (4c6ba66dbf), eksportkontrollen blev omgået i en milliardstor chipsmuglingssag (e5726087fc), Det Hvide Hus blandede sig i genindsættelsen af Nvidias direktør (1f21968723), og USA vil nu diktere Europas eksportpolitik på chipområdet (c4641b6de2). Naboer til datacentre får besked om at ingen myndighed kan hjælpe dem (a2402cbd71).",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "1f38fae9d1",
+          "titel": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "link": "https://spectrum.ieee.org/california-deepfake-law",
+          "kilde": "IEEE Spectrum AI"
+        },
+        {
+          "id": "6ec3eca952",
+          "titel": "FDA’s first AI-focused cGMP warning letter signals new scrutiny for manufacturers",
+          "link": "https://www.biospace.com/policy/fdas-first-ai-focused-cgmp-warning-letter-signals-new-scrutiny-for-manufacturers",
+          "kilde": "AI Incident Database"
+        },
+        {
+          "id": "4c6ba66dbf",
+          "titel": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+          "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+          "kilde": "WIRED AI"
+        },
+        {
+          "id": "e5726087fc",
+          "titel": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "kilde": "Ars Technica AI"
+        },
+        {
+          "id": "c4641b6de2",
+          "titel": "Kæmpe opgør: USA vil diktere, hvad Europa må sælge af mikrochip-produkter",
+          "link": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter",
+          "kilde": "Ingeniøren"
+        },
+        {
+          "id": "a2402cbd71",
+          "titel": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "kilde": "Ars Technica AI"
+        }
+      ]
+    },
+    {
+      "id": "koncentration",
+      "label": "Magt- og infrastrukturkoncentration",
+      "vaegt": 0.5,
+      "score": 66,
+      "tone": "hoej",
+      "begrundelse": "Måneden er domineret af, hvor meget der afhænger af få aktører: Nvidia-skandalen og 12 timers kongreshøring viser, at én virksomheds ledelse er et nationalt sikkerhedsanliggende (28c6317fa2, 1f21968723), SpaceX planlægger at opsende chips for 19 mia. dollar om året til sin egen rumbaserede datacenterkonstellation (4bf7fccf28), og AWS binder både Anthropic og OpenAI tættere til sin infrastruktur (b8d920698c, 574d73863e). I Danmark presses elnettet og datacenterprojekter vakler efter Energinets udelukkelse (7547b666bc), mens EU's afhængighed af amerikanske skyleverandører og Cloud Act skaber politisk uro (c6454f96af).",
+      "ubegrundet": false,
+      "kilder": [
+        {
+          "id": "28c6317fa2",
+          "titel": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "kilde": "TechCrunch AI"
+        },
+        {
+          "id": "1f21968723",
+          "titel": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+          "kilde": "WIRED AI"
+        },
+        {
+          "id": "4bf7fccf28",
+          "titel": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "kilde": "TechCrunch AI"
+        },
+        {
+          "id": "b8d920698c",
+          "titel": "AWS is making Anthropic Claude available on-premises for the first time",
+          "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "kilde": "TechCrunch AI"
+        },
+        {
+          "id": "7547b666bc",
+          "titel": "Danske datacentre vakler efter Energinet-udelukkelse: »Man kan ikke bygge uden strøm«",
+          "link": "https://ing.dk/artikel/danske-datacentre-vakler-efter-energinet-udelukkelse-man-kan-ikke-bygge-uden-stroem",
+          "kilde": "Ingeniøren"
+        },
+        {
+          "id": "c6454f96af",
+          "titel": "Panik over data-aftale: ‘Kan blokere amerikanske selskaber fra store udbud’",
+          "link": "https://www.version2.dk/artikel/panik-over-data-aftale-kan-blokere-amerikanske-selskaber-fra-store-udbud",
+          "kilde": "Version2"
+        }
+      ]
+    }
+  ],
+  "vigtigste_haendelser": [
+    {
+      "overskrift": "AI-assisteret bevis for Riemann-hypotesen rystede matematikken",
+      "betydning": "Det er første gang et AI-system kreditteres for arbejde på et af matematikkens største åbne problemer, hvilket flytter grænsen for hvad modellerne kan bidrage med.",
+      "link": "https://spectrum.ieee.org/riemann-ai-proof",
+      "kilde": "IEEE Spectrum AI"
+    },
+    {
+      "overskrift": "Anthropic fandt svagheder i kvantesikker kryptering – men ikke i nutidens",
+      "betydning": "Episoden viser både AI's nye rolle i sikkerhedsforskning og hvor hurtigt ubegrundet panik kan sprede sig i sikkerhedsmiljøet.",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "kilde": "MIT Technology Review AI"
+    },
+    {
+      "overskrift": "Nvidia-direktør i 12 timers høring om chipsmugling til Kina",
+      "betydning": "Sagen afslører, hvor skrøbelig eksportkontrollen er, og hvor afhængig hele AI-økonomien er af én virksomhed og dens ledelse.",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "kilde": "TechCrunch AI"
+    },
+    {
+      "overskrift": "Deepfake-reklame kostede 76-årig østriger 60.000 euro",
+      "betydning": "Et typisk og veldokumenteret eksempel på, at stemme- og videokloning nu driver svindel mod almindelige borgere i industriel skala.",
+      "link": "https://www.sn.at/salzburg/chronik/betrueger-brachten-mit-promi-video-flachgauer-pensionistin-um-60000-euro-art-687276",
+      "kilde": "AI Incident Database"
+    },
+    {
+      "overskrift": "Afklædnings-apps stadig tilgængelige i EU på trods af forbud",
+      "betydning": "Viser afstanden mellem vedtaget regulering og faktisk håndhævelse på et område med dokumenterede overgreb.",
+      "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "kilde": "WIRED AI"
+    }
+  ],
+  "grundlag": {
+    "antal_artikler": 140,
+    "antal_kilder": 15,
+    "periode_start": "2026-11-28",
+    "periode_slut": "2026-12-31",
+    "artikel_ider": [
+      "618dd4f1eb",
+      "b98f270bbe",
+      "394918179b",
+      "c400439ee7",
+      "d5dc1eecb8",
+      "1f38fae9d1",
+      "c2431685fe",
+      "704abe9d6f",
+      "b6eb3b962e",
+      "b2be9dc685",
+      "1bfd07aab8",
+      "967ee17322",
+      "c9066cbdc0",
+      "1f21968723",
+      "e5726087fc",
+      "ccab944531",
+      "f840bcc476",
+      "a8f2147855",
+      "6e5daaebf4",
+      "623145ed06",
+      "6bc4b238dc",
+      "f3ffc0b795",
+      "d0e0c3863b",
+      "00e8920eed",
+      "b6e5ccdd64",
+      "c3e2f9fc76",
+      "a630b2c723",
+      "977b13d55e",
+      "d11da8cbbe",
+      "80a1ef829d",
+      "8a06864a90",
+      "e2752079f3",
+      "bd86d6c63f",
+      "095f7a992d",
+      "2cf0432cec",
+      "db992aeaf3",
+      "48adf9a274",
+      "69cfc53fb7",
+      "089c94f18c",
+      "e71e7daa9f",
+      "39a0c01058",
+      "8ed64afb8a",
+      "73df32e1d0",
+      "d574763301",
+      "a2402cbd71",
+      "a5fd687388",
+      "868471174b",
+      "a9a9d5e638",
+      "376037a3ee",
+      "d56b770f5c",
+      "f8b0f7518c",
+      "3550fe945b",
+      "074ec70f7d",
+      "fa90860ba9",
+      "3a8ed2fda5",
+      "10ac605455",
+      "2af4ac56ae",
+      "2aeaf8659f",
+      "96d9017489",
+      "a85f1da902",
+      "6ec3eca952",
+      "209242da71",
+      "fb0f14c183",
+      "c38aca7d5a",
+      "4cea6daaf3",
+      "b360a93505",
+      "a57d0f3743",
+      "0453bf0317",
+      "6299a8a49f",
+      "552effd8f7",
+      "abfc1e0add",
+      "b58d297f12",
+      "b8d920698c",
+      "39a04515fd",
+      "291160505e",
+      "1386aadd75",
+      "e053feff5b",
+      "28c6317fa2",
+      "0497202c14",
+      "9bfcfa9946",
+      "4c6ba66dbf",
+      "e37ae3c60b",
+      "127221824f",
+      "2ad3ebcebe",
+      "5ce126df49",
+      "75b36f5df3",
+      "8fe149b920",
+      "9aae24a474",
+      "56fbaae890",
+      "d13447a13f",
+      "2ec79863ee",
+      "cb72dfae11",
+      "c6454f96af",
+      "472e764eb8",
+      "257bab04e1",
+      "94e1925493",
+      "97eeb16efc",
+      "f9f78bf750",
+      "b94917fb93",
+      "7f54e13359",
+      "b1a238d97d",
+      "34c5bbb61c",
+      "136b9f3c1c",
+      "5e53e110c5",
+      "bd0ad0ab08",
+      "a3190c0966",
+      "f3352da593",
+      "181ebe261a",
+      "95eb1e4fe5",
+      "f329f10e2c",
+      "ccd6c3c6d5",
+      "91808a9b19",
+      "8e5b05f5bf",
+      "b197cbe4cc",
+      "fb6e47976a",
+      "a3b20ecaac",
+      "e1c1b76b65",
+      "7407e5910c",
+      "4bf7fccf28",
+      "009531a027",
+      "8374ca8944",
+      "b9da48a799",
+      "1d4e632921",
+      "086ac6cd27",
+      "a60ce477a1",
+      "58ae115bcd",
+      "ba36e1b371",
+      "ee14b3a8e5",
+      "0761c4e415",
+      "af86081ccc",
+      "7547b666bc",
+      "30b42924ea",
+      "e22d2555d7",
+      "c4641b6de2",
+      "ae3d6f76ed",
+      "1ffbd4c3d6",
+      "103c0fd688",
+      "64c64f6e04",
+      "5568840391",
+      "574d73863e"
+    ]
+  },
+  "kildestatus": [
+    {
+      "navn": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/rss.xml",
+      "ok": true,
+      "antal_hentet": 421,
+      "antal_i_perioden": 25,
+      "fejl": null
+    },
+    {
+      "navn": "EU AI Act Newsletter",
+      "url": "https://artificialintelligenceact.eu/feed/",
+      "ok": false,
+      "antal_hentet": 0,
+      "antal_i_perioden": 0,
+      "fejl": "ingen artikler i puljen denne måned"
+    },
+    {
+      "navn": "Lawfare",
+      "url": "https://www.lawfaremedia.org/feeds/articles",
+      "ok": true,
+      "antal_hentet": 77,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "ok": true,
+      "antal_hentet": 212,
+      "antal_i_perioden": 12,
+      "fejl": null
+    },
+    {
+      "navn": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "ok": true,
+      "antal_hentet": 24,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/",
+      "ok": true,
+      "antal_hentet": 40,
+      "antal_i_perioden": 10,
+      "fejl": null
+    },
+    {
+      "navn": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "ok": true,
+      "antal_hentet": 132,
+      "antal_i_perioden": 10,
+      "fejl": null
+    },
+    {
+      "navn": "WIRED AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "ok": true,
+      "antal_hentet": 76,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "IEEE Spectrum AI",
+      "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
+      "ok": true,
+      "antal_hentet": 25,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "ok": true,
+      "antal_hentet": 118,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "ZDNet AI",
+      "url": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
+      "ok": true,
+      "antal_hentet": 102,
+      "antal_i_perioden": 6,
+      "fejl": null
+    },
+    {
+      "navn": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "ok": false,
+      "antal_hentet": 0,
+      "antal_i_perioden": 0,
+      "fejl": "ingen artikler i puljen denne måned"
+    },
+    {
+      "navn": "DR Viden",
+      "url": "https://www.dr.dk/nyheder/service/feeds/viden",
+      "ok": true,
+      "antal_hentet": 27,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "Version2",
+      "url": "https://www.version2.dk/rss",
+      "ok": true,
+      "antal_hentet": 68,
+      "antal_i_perioden": 10,
+      "fejl": null
+    },
+    {
+      "navn": "Ingeniøren",
+      "url": "https://ing.dk/rss",
+      "ok": true,
+      "antal_hentet": 221,
+      "antal_i_perioden": 8,
+      "fejl": null
+    },
+    {
+      "navn": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "ok": true,
+      "antal_hentet": 59,
+      "antal_i_perioden": 6,
+      "fejl": null
+    },
+    {
+      "navn": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "ok": true,
+      "antal_hentet": 14,
+      "antal_i_perioden": 6,
+      "fejl": null
+    },
+    {
+      "navn": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "ok": true,
+      "antal_hentet": 1,
+      "antal_i_perioden": 0,
+      "fejl": null
+    },
+    {
+      "navn": "Transformer",
+      "url": "https://www.transformernews.ai/feed",
+      "ok": true,
+      "antal_hentet": 16,
+      "antal_i_perioden": 5,
+      "fejl": null
+    },
+    {
+      "navn": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "ok": true,
+      "antal_hentet": 96,
+      "antal_i_perioden": 5,
+      "fejl": null
+    },
+    {
+      "navn": "Gary Marcus",
+      "url": "https://garymarcus.substack.com/feed",
+      "ok": true,
+      "antal_hentet": 14,
+      "antal_i_perioden": 4,
+      "fejl": null
+    },
+    {
+      "navn": "Reddit r/artificial",
+      "url": "https://www.reddit.com/r/artificial/.rss",
+      "ok": false,
+      "antal_hentet": 0,
+      "antal_i_perioden": 0,
+      "fejl": "ingen artikler i puljen denne måned"
+    },
+    {
+      "navn": "Hacker News",
+      "url": "https://news.ycombinator.com/rss",
+      "ok": true,
+      "antal_hentet": 882,
+      "antal_i_perioden": 8,
+      "fejl": null
+    }
+  ],
+  "koersel": {
+    "model": "claude-opus-5",
+    "prompt_hash": "737ec46a4e3261e3",
+    "input_tokens": 28306,
+    "output_tokens": 4721,
+    "advarsler": []
+  }
+}
